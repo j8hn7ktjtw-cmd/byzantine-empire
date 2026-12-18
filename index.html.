@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Eastern Roman Empire: 330–1453</title>
+<meta name="claude:search" content="An illustrated-style history website about the Eastern Roman (Byzantine) Empire, from Constantine’s founding of Constantinople in 330 to its fall in 1453. Scroll through nine eras, each with a short story and expandable key moments, then test yourself with a five-question quiz at the bottom. Styled in imperial purple and mosaic gold, like a Byzantine manuscript.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6efe0;--bg2:#ece1c8;--ink:#2a1633;--mute:#5d4668;--gold:#8a6414;--gold2:#b8862b;--purple:#4a1d5c;--rule:#c9b48a;--card:#fbf6ea;
+  color-scheme:light;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#1b0d24;--bg2:#2a1236;--ink:#f1e7d0;--mute:#b9a6c4;--gold:#e0b04a;--gold2:#f2cd7a;--purple:#6b2c82;--rule:#5a3a6b;--card:#26122f;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1b0d24;--bg2:#2a1236;--ink:#f1e7d0;--mute:#b9a6c4;--gold:#e0b04a;--gold2:#f2cd7a;--purple:#6b2c82;--rule:#5a3a6b;--card:#26122f;color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.65 "EB Garamond",Georgia,"Times New Roman",serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg2);z-index:30}
+h1,h2,h3{font-family:Cinzel,"Trajan Pro",Georgia,serif;font-weight:700;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg2);border-bottom:2px solid var(--gold);display:flex;gap:4px;overflow-x:auto;padding:0 10px;scrollbar-width:none}
+nav a{flex:none;padding:14px 12px;text-decoration:none;font-family:Cinzel,Georgia,serif;font-size:14px;font-weight:500;color:var(--mute);white-space:nowrap}
+nav a:hover{color:var(--gold)}
+
+.hero{text-align:center;padding:84px 22px 96px;background:
+  radial-gradient(circle at 50% 0%,var(--purple) 0,transparent 70%),
+  repeating-conic-gradient(from 45deg at 50% 50%,var(--bg2) 0 25%,var(--bg) 0 50%) 0 0/36px 36px;
+  border-bottom:6px double var(--gold);color:var(--ink)}
+.seal{width:112px;height:112px;margin:0 auto 26px;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 0 7px var(--bg),0 0 0 9px var(--gold);display:grid;place-items:center;background:var(--bg)}
+.seal svg{width:68px;height:68px}
+.hero h1{font-size:clamp(34px,8.4vw,76px);letter-spacing:.02em;color:var(--gold)}
+.hero p.sub{max-width:34em;margin:20px auto 0;font-size:1.2em;font-style:italic;color:var(--ink)}
+.dates{display:inline-block;margin-top:28px;padding:8px 26px;border:1px solid var(--gold);font-family:Cinzel,Georgia,serif;font-size:20px;color:var(--gold);background:var(--bg)}
+
+main{max-width:760px;margin:0 auto;padding:20px 22px 40px}
+.intro{padding:34px 0 8px;font-size:1.08em}
+.intro p:first-child::first-letter{font-family:Cinzel,Georgia,serif;float:left;font-size:3.6em;line-height:.85;padding:6px 10px 0 0;color:var(--gold);font-weight:700}
+
+.rail{position:relative;margin-top:30px;padding-left:34px;border-left:3px solid var(--gold)}
+section.era{position:relative;padding:34px 0 20px}
+section.era::before{content:"";position:absolute;left:-44px;top:44px;width:18px;height:18px;transform:rotate(45deg);background:var(--gold);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--gold)}
+.when{font-family:Cinzel,Georgia,serif;color:var(--gold);font-size:16px;font-weight:500;margin:0 0 6px}
+section.era h2{font-size:clamp(25px,5.6vw,36px);color:var(--ink);margin-bottom:14px}
+section.era p{margin:0 0 14px}
+
+details{margin-top:18px;background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--gold)}
+summary{cursor:pointer;padding:12px 16px;font-family:Cinzel,Georgia,serif;font-size:15px;font-weight:500;color:var(--gold);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details ul{margin:0;padding:2px 18px 16px 36px;color:var(--ink)}
+details li{margin:7px 0}
+details b{font-weight:500;color:var(--gold)}
+
+.quote{margin:30px 0 0;padding:22px 24px;background:var(--bg2);border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);text-align:center;font-style:italic;font-size:1.12em}
+.quote small{display:block;margin-top:8px;font-style:normal;font-size:.8em;color:var(--mute)}
+
+footer{text-align:center;padding:36px 22px 56px;border-top:6px double var(--gold);background:var(--bg2);color:var(--mute);font-size:.9em}
+footer strong{font-family:Cinzel,Georgia,serif;color:var(--gold);font-weight:500}
+
+.quiz{margin:36px 0 10px;padding:26px 22px;background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--gold)}
+.quiz h2{font-size:clamp(25px,5.6vw,34px);margin-bottom:6px}
+.quiz .meta{margin:0 0 18px;color:var(--mute);font-size:.9em}
+.quiz .q{font-size:1.12em;margin:0 0 14px}
+.opt{display:block;width:100%;margin:8px 0;padding:11px 14px;text-align:left;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--rule);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--gold)}
+.opt:disabled{cursor:default;opacity:1}
+.opt.ok{border:2px solid var(--gold);background:var(--bg2)}
+.opt.ok::before{content:"\2713  ";color:var(--gold);font-weight:700}
+.opt.bad{border:2px dashed var(--mute);text-decoration:line-through}
+.opt.bad::before{content:"\2717  ";text-decoration:none;display:inline-block}
+.why{margin:14px 0 0;padding:12px 14px;border-left:4px solid var(--gold);background:var(--bg2)}
+.btn{margin-top:16px;padding:10px 24px;font-family:Cinzel,Georgia,serif;font-size:15px;font-weight:500;color:var(--bg);background:var(--gold);border:0;cursor:pointer}
+.btn:hover{background:var(--gold2)}
+.score{font-family:Cinzel,Georgia,serif;font-size:clamp(28px,7vw,44px);color:var(--gold);margin:6px 0 10px}
+@media (max-width:520px){body{font-size:18px}.rail{padding-left:26px}section.era::before{left:-36px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Eras">
+  <a href="#origins">Origins</a>
+  <a href="#justinian">Justinian</a>
+  <a href="#survival">Survival</a>
+  <a href="#icons">Iconoclasm</a>
+  <a href="#renaissance">Golden age</a>
+  <a href="#komnenoi">Komnenoi</a>
+  <a href="#1204">1204</a>
+  <a href="#fall">Fall</a>
+  <a href="#legacy">Legacy</a>
+  <a href="#quiz">Quiz</a>
+</nav>
+
+<header class="hero">
+  <div class="seal" aria-hidden="true">
+    <svg viewBox="0 0 64 64" fill="none" stroke="#b8862b" stroke-width="4" stroke-linecap="square"><path d="M32 6v52M6 32h52"/><path d="M32 6l-6 6h12zM32 58l-6-6h12zM6 32l6-6v12zM58 32l-6-6v12z" fill="#b8862b" stroke="none"/><circle cx="32" cy="32" r="9"/></svg>
+  </div>
+  <h1>The Eastern Roman Empire</h1>
+  <p class="sub">For more than a thousand years, Rome’s other half kept its laws, its name and its capital alive.</p>
+  <div class="dates">330 – 1453</div>
+</header>
+
+<main>
+  <div class="intro">
+    <p>The people we call Byzantines never used that word. They called themselves Romans, and their state the Roman Empire, a title it held until the day Constantinople fell. “Byzantine” was a label added by later Western historians.</p>
+    <p>Scroll down the gold line to follow the story, era by era. Open the panels for the people and dates behind each chapter.</p>
+  </div>
+
+  <div class="rail">
+
+    <section class="era" id="origins">
+      <p class="when">330 – 476</p>
+      <h2>A new Rome on the Bosphorus</h2>
+      <p>In 330 Emperor Constantine I dedicated a new capital on the site of the old Greek town of Byzantium. Constantinople sat on a strait between Europe and Asia, with the sea on three sides and a harbor called the Golden Horn. It was easy to defend and perfectly placed for trade.</p>
+      <p>The empire was formally split between eastern and western emperors after Theodosius I died in 395. The West, stretched thin and battered by migrations, collapsed in 476. The East, richer and better defended, carried on.</p>
+      <details><summary>Key moments</summary><ul>
+        <li><b>313:</b> Edict of Milan ends the persecution of Christians.</li>
+        <li><b>325:</b> Council of Nicaea defines core Christian doctrine.</li>
+        <li><b>330:</b> Constantinople is dedicated.</li>
+        <li><b>395:</b> The empire is divided for the last time.</li>
+        <li><b>476:</b> The last western emperor is deposed. The eastern emperor remains.</li>
+      </ul></details>
+    </section>
+
+    <section class="era" id="justinian">
+      <p class="when">527 – 565</p>
+      <h2>Justinian and the dream of restoration</h2>
+      <p>Justinian I wanted to win back the lost western provinces. His general Belisarius retook North Africa from the Vandals and then fought a long war for Italy, and the empire briefly ringed the Mediterranean again.</p>
+      <p>At home he had the old laws gathered into the <i>Corpus Juris Civilis</i>, which shaped European legal thought for centuries. After a riot burned the city center in 532, he built Hagia Sophia, whose great dome was finished in just five years.</p>
+      <details><summary>Key moments</summary><ul>
+        <li><b>529–534:</b> Roman law is codified.</li>
+        <li><b>532:</b> The Nika riots nearly topple Justinian. Empress Theodora urges him to stay and fight.</li>
+        <li><b>537:</b> Hagia Sophia is consecrated.</li>
+        <li><b>541:</b> A deadly plague reaches the empire and drains its strength.</li>
+      </ul></details>
+    </section>
+
+    <section class="era" id="survival">
+      <p class="when">602 – 717</p>
+      <h2>Near collapse and survival</h2>
+      <p>The empire had little time to recover. Persian armies overran Syria, Egypt and Palestine in the early 600s. Emperor Heraclius answered with a bold counterattack deep into Persia and won everything back in 628.</p>
+      <p>Exhausted, the empire then faced a new power. Arab armies took Syria, Egypt and North Africa in a few years. The empire shrank to Anatolia, the Balkans coast and pieces of Italy, but Constantinople’s walls and a weapon called Greek fire saved the capital from repeated sieges.</p>
+      <details><summary>Key moments</summary><ul>
+        <li><b>628:</b> Heraclius defeats Persia.</li>
+        <li><b>636:</b> Defeat at the Yarmouk river opens Syria to the Arabs.</li>
+        <li><b>c. 672:</b> Greek fire, a flammable liquid projected from ships, is first used against Arab fleets.</li>
+        <li><b>717–718:</b> Leo III breaks the great Arab siege of Constantinople.</li>
+      </ul></details>
+    </section>
+
+    <section class="era" id="icons">
+      <p class="when">726 – 843</p>
+      <h2>The quarrel over icons</h2>
+      <p>For over a century the empire argued over whether it was right to venerate holy images. Emperors who opposed them, called iconoclasts, removed icons from churches. Monks and many ordinary people resisted.</p>
+      <p>The dispute was settled in 843, when icons were restored. That event is still celebrated each year as the Triumph of Orthodoxy, and the images that followed shaped the look of Orthodox art.</p>
+      <details><summary>Key moments</summary><ul>
+        <li><b>726–730:</b> Leo III begins the campaign against icons.</li>
+        <li><b>787:</b> A church council briefly allows icons.</li>
+        <li><b>843:</b> Empress Theodora restores them for good.</li>
+      </ul></details>
+    </section>
+
+    <section class="era" id="renaissance">
+      <p class="when">867 – 1056</p>
+      <h2>The Macedonian golden age</h2>
+      <p>Under the Macedonian dynasty the empire grew confident and wealthy again. Scholars copied and studied ancient Greek texts, artists worked in ivory and gold, and missionaries carried Christianity and the Cyrillic alphabet to the Slavs.</p>
+      <p>Basil II, nicknamed “the Bulgar-Slayer,” crushed the Bulgarian state in 1018 and left the treasury full. By his death in 1025 the empire was the strongest power in the Mediterranean world.</p>
+      <details><summary>Key moments</summary><ul>
+        <li><b>867:</b> Basil I founds the dynasty.</li>
+        <li><b>c. 988:</b> Prince Vladimir of Kyiv accepts Orthodox Christianity.</li>
+        <li><b>1018:</b> Bulgaria is absorbed into the empire.</li>
+        <li><b>1054:</b> The Great Schism formally divides the Eastern and Western churches.</li>
+      </ul></details>
+    </section>
+
+    <section class="era" id="komnenoi">
+      <p class="when">1071 – 1185</p>
+      <h2>Defeat at Manzikert and the Komnenian recovery</h2>
+      <p>In 1071 the Seljuk Turks captured the emperor at Manzikert and, in the chaos that followed, most of Anatolia slipped away. When Alexios I Komnenos took the throne in 1081, he rebuilt the army and the finances and asked the West for soldiers. That request helped set off the First Crusade.</p>
+      <p>Alexios, his son John II and his grandson Manuel I rebuilt a strong state and regained coastal Anatolia. But Manuel’s defeat at Myriokephalon in 1176 ended the hope of a full recovery.</p>
+      <details><summary>Key moments</summary><ul>
+        <li><b>1071:</b> Battle of Manzikert.</li>
+        <li><b>1081:</b> Alexios I seizes the throne.</li>
+        <li><b>1096:</b> The First Crusade passes through Constantinople.</li>
+        <li><b>1176:</b> Manuel I loses at Myriokephalon.</li>
+      </ul></details>
+    </section>
+
+    <section class="era" id="1204">
+      <p class="when">1204 – 1261</p>
+      <h2>The Fourth Crusade</h2>
+      <p>A crusading army meant for Egypt was diverted by debts to Venice and by a dispute over the throne. In April 1204 it stormed Constantinople and sacked it, carrying off relics and treasures. The empire broke apart into a Latin-ruled state and several Greek successor states.</p>
+      <p>The Greek state based at Nicaea survived and slowly gathered strength. In 1261 its emperor, Michael VIII Palaiologos, retook Constantinople almost without a fight.</p>
+      <details><summary>Key moments</summary><ul>
+        <li><b>1204:</b> Crusaders take and plunder the city.</li>
+        <li><b>1204–1261:</b> Successor states form at Nicaea, Trebizond and Epirus.</li>
+        <li><b>1261:</b> The Greeks return to Constantinople.</li>
+      </ul></details>
+    </section>
+
+    <section class="era" id="fall">
+      <p class="when">1261 – 1453</p>
+      <h2>The long twilight and the fall</h2>
+      <p>The restored empire was a shadow of its old self: poor, small and surrounded. The Ottoman Turks, a rising power, took the rest of Anatolia and then crossed into Europe. Constantinople became an island of Roman territory in a growing Ottoman state.</p>
+      <p>On 29 May 1453 Sultan Mehmed II took the city after a siege of about seven weeks, using huge cannon against the old walls. The last emperor, Constantine XI Palaiologos, died fighting. Hagia Sophia became a mosque.</p>
+      <details><summary>Key moments</summary><ul>
+        <li><b>1354:</b> The Ottomans gain their first foothold in Europe.</li>
+        <li><b>1422, 1453:</b> Ottoman sieges, the second one successful.</li>
+        <li><b>29 May 1453:</b> Constantinople falls.</li>
+        <li><b>1460–1461:</b> The Greek holdouts at Mistra and Trebizond are conquered.</li>
+      </ul></details>
+    </section>
+
+    <section class="era" id="legacy">
+      <p class="when">After 1453</p>
+      <h2>What Byzantium left behind</h2>
+      <p>Byzantine scholars who fled west brought Greek manuscripts and teaching with them, feeding the Italian Renaissance. Roman law, as Justinian organized it, lives on in many modern legal systems.</p>
+      <p>The empire’s church, art and ceremony shaped Orthodox Christianity across Greece, the Balkans and Russia. Moscow later took up the idea of being a “Third Rome.” And the empire’s survival for over a millennium kept ancient Greek writing alive for everyone after it.</p>
+    </section>
+
+  </div>
+
+  <section class="quiz" id="quiz" aria-live="polite">
+    <h2>Test your knowledge</h2>
+    <p class="meta" id="qmeta"></p>
+    <div id="qbody"></div>
+  </section>
+</main>
+
+<footer>
+  <strong>The Eastern Roman Empire</strong><br>
+  A short guide to a long history. Dates are traditional and some are approximate.
+</footer>
+
+<script>
+(function(){
+  var Q=[
+    {q:"In what year was Constantinople dedicated as the new capital?",o:["330","395","476","527"],a:0,w:"Constantine I dedicated the city in 330, on the site of ancient Byzantium."},
+    {q:"Which emperor had Hagia Sophia built after the Nika riots?",o:["Constantine I","Heraclius","Justinian I","Basil II"],a:2,w:"Justinian I rebuilt the church, and it was consecrated in 537."},
+    {q:"What was Greek fire used for?",o:["Lighting the city walls at night","Setting enemy ships ablaze","Signaling between provinces","Heating the baths of the capital"],a:1,w:"It was a flammable liquid projected from ships, and it helped save Constantinople from Arab fleets."},
+    {q:"Who captured and sacked Constantinople in 1204?",o:["The Ottoman Turks","The Persians","The Arabs","The Fourth Crusade"],a:3,w:"A crusading army, diverted by debts to Venice and a throne dispute, stormed the city in April 1204."},
+    {q:"When did Constantinople fall to Sultan Mehmed II?",o:["1071","1261","1453","1204"],a:2,w:"The city fell on 29 May 1453, and Constantine XI died in the fighting."}
+  ];
+  var i=0,score=0,meta=document.getElementById("qmeta"),body=document.getElementById("qbody");
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+  function show(){
+    body.textContent="";
+    if(i>=Q.length){
+      meta.textContent="Quiz complete";
+      body.appendChild(el("p","score",score+" of "+Q.length));
+      body.appendChild(el("p","",score===Q.length?"A perfect score. You would have done well in the imperial court.":score>=3?"A strong showing. Revisit the eras you missed to fill in the gaps.":"A good start. Scroll back up through the timeline and try again."));
+      var r=el("button","btn","Try again");
+      r.onclick=function(){i=0;score=0;show()};
+      body.appendChild(r);return;
+    }
+    var d=Q[i];
+    meta.textContent="Question "+(i+1)+" of "+Q.length;
+    body.appendChild(el("p","q",d.q));
+    var btns=[];
+    d.o.forEach(function(t,k){
+      var b=el("button","opt",t);b.type="button";btns.push(b);
+      b.onclick=function(){
+        btns.forEach(function(x,j){x.disabled=true;if(j===d.a)x.classList.add("ok")});
+        if(k===d.a){score++}else{b.classList.add("bad")}
+        body.appendChild(el("p","why",(k===d.a?"Correct. ":"Not quite. ")+d.w));
+        var n=el("button","btn",i===Q.length-1?"See my score":"Next question");
+        n.onclick=function(){i++;show()};
+        body.appendChild(n);n.focus();
+      };
+      body.appendChild(b);
+    });
+  }
+  show();
+})();
+</script>
+</body>
+</html>
